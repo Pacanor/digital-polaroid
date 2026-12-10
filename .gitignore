@@ -1,0 +1,14 @@
+
+# Environment files and secrets: never commit
+.env
+.env.*
+!.env.example
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+service-account*.json
+*-adminsdk-*.json
+credentials.json
